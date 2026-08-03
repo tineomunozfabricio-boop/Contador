@@ -1,0 +1,77 @@
+.contador-card {
+ width: min(90%, 620px);
+ margin: 80px auto;
+ padding: 40px;
+ text-align: center;
+ background: white;
+ border-radius: 24px;
+ box-shadow: 0 12px 35px rgba(15, 23, 42, 0.15);
+}
+.contador-card h1 {
+ margin: 0 0 12px;
+ font-size: 32px;
+ color: #111827;
+}
+.descripcion {
+ margin: 0 0 28px;
+ color: #6b7280;
+}.numero {
+ width: 190px;
+ height: 190px;
+ margin: 0 auto 30px;
+ display: grid;
+ place-items: center;
+ border: 5px solid #2563eb;
+ border-radius: 50%;
+ background: #eff6ff;
+ color: #2563eb;
+ font-size: 76px;
+ font-weight: 800;
+}
+.acciones {
+ display: flex;
+ justify-content: center;
+ gap: 12px;
+ flex-wrap: wrap;
+}
+.boton {
+ padding: 13px 20px;
+ border: 0;
+ border-radius: 10px;
+ color: white;
+ font-size: 15px;
+ font-weight: 700;
+ cursor: pointer;
+}
+.disminuir { background: #4a3e4b; }
+.reiniciar { background: #6b7280; }
+.aumentar { background: #16a34a; }
+.sumar-personalizado button {
+ background: #334468;
+}
+.boton:hover {
+ opacity: 0.86;
+}
+.sumar-personalizado{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-top: 25px;
+    flex-wrap: wrap;
+}
+
+.sumar-personalizado input{
+    width: 180px;
+    padding: 12px;
+    border: 2px solid #2563eb;
+    border-radius: 10px;
+    font-size: 16px;
+    text-align: center;
+    outline: none;
+}
+
+.sumar-personalizado input:focus{
+    border-color: #1d4ed8;
+    box-shadow: 0 0 8px rgba(37,99,235,.4);
+}
